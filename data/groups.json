@@ -1,5 +1,24 @@
 [
   {
+    "id": "div-discord-dividends",
+    "title": "Dividends Official Discord Server",
+    "platform": "Discord",
+    "category": "Dividend Investing",
+    "memberCount": "22,000+ members",
+    "description": "The premier real-time Discord community for dividend tracking spreadsheets, ex-dividend announcements, portfolio roast channels, and DRIP discussions.",
+    "joinUrl": "https://discord.gg/dividends",
+    "tags": [
+      "discord",
+      "dividends",
+      "drip",
+      "portfolio-reviews"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "div-reddit-options",
     "title": "r/options - Option Strategies & Covered Call Yield",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1385,24 +1404,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "div-discord-dividends",
-    "title": "Dividends Official Discord Server",
-    "platform": "Discord",
-    "category": "Dividend Investing",
-    "memberCount": "22,000+ members",
-    "description": "The premier real-time Discord community for dividend tracking spreadsheets, ex-dividend announcements, portfolio roast channels, and DRIP discussions.",
-    "joinUrl": "https://discord.gg/dividends",
-    "tags": [
-      "discord",
-      "dividends",
-      "drip",
-      "portfolio-reviews"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "div-discord-stocks",
